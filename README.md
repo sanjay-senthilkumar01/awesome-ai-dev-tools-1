@@ -11,6 +11,7 @@ A curated list of AI-powered developer tools: terminals and networking, coding a
 ## Contents
 
 - [Tools](#tools)
+- [Sandboxes & agent infrastructure](#sandboxes--agent-infrastructure)
 - [Related lists](#related-lists)
 - [Contributing](#contributing)
 - [shvyac's awesome lists](#shvyacs-awesome-lists)
@@ -28,6 +29,10 @@ A curated list of AI-powered developer tools: terminals and networking, coding a
 - [CodeRabbit](https://www.coderabbit.ai/) - AI code review for pull requests: triage, summaries, security checks; works with GitHub and GitLab. *(closed source)*
 - [Git Tower](https://www.git-tower.com/) - Powerful Git client for Mac and Windows. *(closed source)*
 - [Cursor](https://cursor.com/) - AI coding agent and editor with desktop, CLI, and cloud agents. *(closed source)*
+
+## Sandboxes & agent infrastructure
+
+- [Sandscale](https://sandscale.dev) - Hosted Firecracker microVMs for coding agents (Claude Code, Codex, Cursor), used over MCP, a REST API or an SDK. *(closed source)*
 
 ---
 
