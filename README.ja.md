@@ -11,7 +11,6 @@ AI を活用した開発者向けツールのキュレーションリスト。�
 ## 目次
 
 - [ツール](#ツール)
-- [サンドボックスとエージェント基盤](#サンドボックスとエージェント基盤)
 - [関連リスト](#関連リスト)
 - [コントリビューション](#コントリビューション)
 - [shvyac の awesome リスト](#shvyac-の-awesome-リスト)
@@ -29,10 +28,7 @@ AI を活用した開発者向けツールのキュレーションリスト。�
 - [CodeRabbit](https://www.coderabbit.ai/) - プルリクエスト向け AI コードレビュー。トリアージ、要約、セキュリティチェックに対応し、GitHub / GitLab で利用可能。 *(クローズドソース)*
 - [Git Tower](https://www.git-tower.com/) - Mac / Windows 向けの高機能 Git クライアント。 *(クローズドソース)*
 - [Cursor](https://cursor.com/) - AI コーディングエージェント / エディタ。デスクトップ・CLI・クラウドエージェントを提供。 *(クローズドソース)*
-
-## サンドボックスとエージェント基盤
-
-- [Sandscale](https://sandscale.dev) - Claude Code・Codex・Cursorなどのコーディングエージェントごとに、専用のFirecracker microVMを用意するホスト型サービス。リモートMCPサーバー、REST API、TypeScript SDKから使えます。 *(クローズドソース)*
+- [Sandscale](https://sandscale.dev) - コーディングエージェントの作業をノートPCから移す。開発者あたり最大30環境、各最大16コア・32GB。 *(クローズドソース)*
 
 ---
 
